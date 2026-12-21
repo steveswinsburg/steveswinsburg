@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Steve Swinsburg&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 317, Total Commits  (last year) : 5514, Total PRs: 2481, Total Issues: 775, Contributed to (last year): 138</desc>
+        <desc id="descId">Total Stars Earned: 317, Total Commits  (last year) : 5512, Total PRs: 2481, Total Issues: 775, Contributed to (last year): 138</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.520263968144365;
+        stroke-dashoffset: 15.520264021562804;
       }
     }
   
